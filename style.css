@@ -1,0 +1,38 @@
+<style>
+    body{
+      margin:0;
+      font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+      background:#fff;
+      color:#333;
+    }
+    header{
+      background:#9acce4; /* rosa claro */
+      padding:15px;
+      text-align:center;
+    }
+    nav a{
+      margin:0 10px;
+      text-decoration:none;
+      color:#0aa7f088;
+      font-weight:bold;
+    }
+    section{
+      padding:40px;
+      max-width:800px;
+      margin:auto;
+    }
+    h1{color:#0e7dfdb4}
+    footer{
+      text-align:center;
+      padding:15px;
+      background:#ffcce0;
+      margin-top:20px;
+    }
+    h2{color:#4dbeff}
+    footer{
+      text-align:center;
+      padding:15px;
+      background:#ffffff;
+      margin-top:20px;
+    }
+  </style>
